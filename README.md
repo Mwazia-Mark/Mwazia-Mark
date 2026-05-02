@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Mark Mwazia.
 
-<!--
-**Mwazia-Mark/Mwazia-Mark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year BSc Computer Science student @ Uganda Christian University. 
+🔬 Researcher | ML-based Malaria Outbreak Prediction using climatic & health data. 
+🛡️ Interested in Cybersecurity, Digital Forensics & Machine Learning.  
+🌍 Based in Uganda.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Skills & Tools
+- **Languages:** Python, SQL, Java, C++, CSS,HTML
+- **ML/AI:** Scikit-learn, XGBoost, Random Forest, ANN
+- **Databases:** MySQL, Oracle DB, ER/EER Design, Draw.io
+- **Systems:** Windows Server, Active Directory, VirtualBox
+- **Writing Tools:** LateX, Microsoft Word, Markdown, Overleaf
+- **Other:** LaTeX, Git, Linux
+
+---
+
+## 📌 Current Projects
+- 🦟 ML model for predicting malaria outbreaks in Uganda (XGBoost, Random Forest, SHAP)
+- 🌾 Agricultural Services Database — Coffee Farm Management System
+- 🖥️ Windows Server 2025 Network Infrastructure (Active Directory, DNS, DHCP)
+
+---
+
+## 📫 Reach Me
+- GitHub: [Mwazia-Mark](https://github.com/Mwazia-Mark)
+
+---
+
+![Mark's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mwazia-Mark&show_icons=true&theme=dark)
