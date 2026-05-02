@@ -21,6 +21,7 @@
 - 🦟 ML model for predicting malaria outbreaks in Uganda (XGBoost, Random Forest, SHAP)
 - 🌾 Agricultural Services Database — Coffee Farm Management System
 - 🖥️ Windows Server 2025 Network Infrastructure (Active Directory, DNS, DHCP)
+-  🖥️ INTERN - Website that helps students to find internships easily.
 
 ---
 
